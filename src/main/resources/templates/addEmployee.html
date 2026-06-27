@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<div th:fragment="content">
+
+    <div class="card shadow border-0">
+
+        <div class="card-header bg-primary text-white">
+            <h4 class="mb-0">
+                <i class="fa-solid fa-user-plus"></i>
+                Add Employee
+            </h4>
+        </div>
+
+        <div class="card-body">
+
+            <form th:action="@{/employee/save}" method="post">
+
+                <div class="row">
+
+                    <!-- Employee ID -->
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Employee ID</label>
+                        <input type="text"
+                               class="form-control"
+                               placeholder="EMP001">
+                    </div>
+
+                    <!-- Full Name -->
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Full Name</label>
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Enter Full Name">
+                    </div>
+
+                    <!-- Email -->
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email"
+                               class="form-control"
+                               placeholder="example@gmail.com">
+                    </div>
+
+                    <!-- Phone -->
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Phone Number</label>
+                        <input type="text"
+                               class="form-control"
+                               placeholder="9876543210">
+                    </div>
+
+                    <!-- Gender -->
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Gender</label>
+
+                        <select class="form-select">
+
+                            <option selected>Select Gender</option>
+                            <option>Male</option>
+                            <option>Female</option>
+                            <option>Other</option>
+
+                        </select>
+                    </div>
+
+                    <!-- Department -->
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Department</label>
+
+                        <select class="form-select">
+
+                            <option selected>Select Department</option>
+                            <option>IT</option>
+                            <option>HR</option>
+                            <option>Finance</option>
+                            <option>Sales</option>
+                            <option>Marketing</option>
+
+                        </select>
+                    </div>
+
+                    <!-- Designation -->
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Designation</label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Software Engineer">
+                    </div>
+
+                    <!-- Salary -->
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Salary</label>
+
+                        <input type="number"
+                               class="form-control"
+                               placeholder="50000">
+                    </div>
+
+                    <!-- Date of Joining -->
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Joining Date</label>
+
+                        <input type="date"
+                               class="form-control">
+                    </div>
+
+                    <!-- Status -->
+
+                    <div class="col-md-6 mb-3">
+
+                        <label class="form-label">Status</label>
+
+                        <select class="form-select">
+
+                            <option selected>Active</option>
+                            <option>Inactive</option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Address -->
+
+                    <div class="col-12 mb-3">
+
+                        <label class="form-label">Address</label>
+
+                        <textarea class="form-control"
+                                  rows="4"
+                                  placeholder="Enter Employee Address"></textarea>
+
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <div class="text-end">
+
+                    <button type="reset"
+                            class="btn btn-secondary">
+
+                        <i class="fa-solid fa-rotate-left"></i>
+
+                        Reset
+
+                    </button>
+
+                    <button type="submit"
+                            class="btn btn-primary">
+
+                        <i class="fa-solid fa-floppy-disk"></i>
+
+                        Save Employee
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+</html>

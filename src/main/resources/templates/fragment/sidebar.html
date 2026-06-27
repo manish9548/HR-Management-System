@@ -1,0 +1,48 @@
+<div class="sidebar"
+     th:fragment="sidebar" xmlns:th="http://www.w3.org/1999/xhtml">
+
+    <div>
+
+        <h2 class="logo">
+            <i class="fa-solid fa-building"></i>
+            HRMS
+        </h2>
+
+        <a th:href="@{/dashboard}">
+            <i class="fa-solid fa-house"></i>
+            Dashboard
+        </a>
+
+        <a th:href="@{/addEmploye}">
+            <i class="fa-solid fa-user-plus"></i>
+            Add Employee
+        </a>
+
+        <a th:href="@{/employees}">
+            <i class="fa-solid fa-users"></i>
+            Employees
+        </a>
+
+        <a th:href="@{/attendance}">
+            <i class="fa-solid fa-calendar-check"></i>
+            Attendance
+        </a>
+
+        <a th:href="@{/payroll}">
+            <i class="fa-solid fa-money-check-dollar"></i>
+            Payroll
+        </a>
+
+        <a th:href="@{/settings}">
+            <i class="fa-solid fa-gear"></i>
+            Settings
+        </a>
+
+    </div>
+
+    <a th:href="@{/logout}">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Logout
+    </a>
+
+</div>
